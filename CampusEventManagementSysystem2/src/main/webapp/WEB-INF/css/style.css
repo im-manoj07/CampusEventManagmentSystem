@@ -1,0 +1,219 @@
+ /* BODY & GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f2ff; /* Light sky blue */
+    color: #1a3d6d; /* Dark blue text */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #3399ff; /* Medium blue navbar */
+    padding: 10px 20px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    flex: 1; /* footer stays at bottom */
+}
+
+/* HEADINGS */
+h1, h2 {
+    text-align: center;
+    color: #1a3d6d; /* Dark blue */
+}
+
+/* PARAGRAPH / DESCRIPTION */
+p {
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* BUTTONS */
+button, .btn {
+    background-color: #3399ff; /* Medium blue */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+}
+button:hover, .btn:hover {
+    background-color: #2673cc; /* Darker blue on hover */
+}
+
+/* FOOTER */
+footer {
+    background-color: #3399ff;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-top: 1px solid #2673cc;
+}
+ /* Table Styling */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.styled-table thead tr {
+    background-color: #3399ff; /* navbar blue */
+    color: white;
+    text-align: left;
+}
+
+.styled-table th, .styled-table td {
+    padding: 10px;
+    border-bottom: 1px solid #b3d1ff; /* light separator */
+}
+
+ 
+
+ 
+.styled-table a.btn {
+    font-size: 13px;
+    padding: 5px 10px;
+}
+
+/* Event Details Section */
+.event-details p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.event-details b {
+    color: #1a3d6d; /* dark blue heading */
+}
+
+ /* Event Details Alignment */
+.event-details {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #cce0ff;
+}
+
+.detail-row {
+    display: flex;
+    padding: 8px 0;
+    border-bottom: 1px solid #e6f2ff;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row .label {
+    width: 150px; /* fixed width for labels */
+    font-weight: bold;
+    color: #1a3d6d;
+}
+
+.detail-row .value {
+    flex: 1;
+    color: #333;
+}
+
+/* Registration Form Styling */
+.registration-form {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #cce0ff;
+}
+
+.registration-form .form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.registration-form label {
+    font-weight: bold;
+    color: #1a3d6d;
+    margin-bottom: 5px;
+}
+
+.registration-form input[type="text"],
+.registration-form input[type="email"] {
+    padding: 8px;
+    border: 1px solid #b3d1ff;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Registration Success Box */
+.success-box {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #cce0ff;
+    text-align: center;
+}
+
+.success-box p {
+    font-size: 16px;
+    color: #1a3d6d;
+    line-height: 1.6;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.styled-table thead tr {
+    background-color: #3399ff;
+    color: white;
+}
+
+.styled-table th, .styled-table td {
+    padding: 10px;
+    border-bottom: 1px solid #b3d1ff;
+    text-align: left;
+}
+
+.styled-table tbody tr:nth-child(even) {
+    background-color: #e6f2ff;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #cce0ff;
+}
+
+
+ 
